@@ -21,7 +21,7 @@ on:
 env:
   PKG_DATE: 20251122
   # MSYS2 only ships the latest OpenSSL, so the pinned LTS is built from source.
-  OPENSSL_VERSION: 3.5.9
+  OPENSSL_VERSION: 3.5.10
   # zlib comes from the RubyInstaller archive (libz-1.dll); the build fails
   # unless the packaged Ruby reports this version.
   ZLIB_VERSION: '1.4'

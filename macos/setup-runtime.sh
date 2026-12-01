@@ -307,7 +307,7 @@ M4_VERSION=1.4.20
 # if [[ "$OPENSSL_1_1_LEGACY" = true ]]; then
 # 	OPENSSL_VERSION=1.1.1w
 # else
-OPENSSL_VERSION=3.5.9
+OPENSSL_VERSION=3.5.10
 # https://zlib.net/
 ZLIB_VERSION=1.4
 # fi
