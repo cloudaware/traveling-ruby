@@ -1,6 +1,6 @@
 # Building Ruby 3.3.14 (Linux / Windows / macOS) with GitHub Actions
 
-Build Traveling Ruby with **OpenSSL 3.5.9**, the 3.5 LTS line (supported until
+Build Traveling Ruby with **OpenSSL 3.5.10**, the 3.5 LTS line (supported until
 2030-04-08), via the repo's workflows.
 
 ## Quick start
@@ -42,9 +42,9 @@ ruby -ropenssl -e 'puts OpenSSL::OPENSSL_VERSION'          # compile-time
 ruby -ropenssl -e 'puts OpenSSL::OPENSSL_LIBRARY_VERSION'  # runtime DLL/lib
 ```
 
-Both should report `3.5.9`. The Windows build fails if either does not.
+Both should report `3.5.10`. The Windows build fails if either does not.
 
-## How OpenSSL 3.5.9 gets in (per platform)
+## How OpenSSL 3.5.10 gets in (per platform)
 
 The version is pinned as `OPENSSL_VERSION` in `linux/image/install.sh`,
 `linux-musl/image/install.sh`, `macos/setup-runtime.sh` and `win.yml`.
@@ -57,9 +57,9 @@ The version is pinned as `OPENSSL_VERSION` in `linux/image/install.sh`,
   UCRT64 toolchain into `/opt/openssl-<version>`, after checking the release
   tarball's sha256. `windows/build-ruby.sh` then takes it from `OPENSSL_DIR`:
   (1) rebuilds the `openssl` extension against it, so `OPENSSL_VERSION` reads
-  3.5.9; (2) overwrites the `libssl`/`libcrypto` DLLs in **both** `bin.real/`
+  3.5.10; (2) overwrites the `libssl`/`libcrypto` DLLs in **both** `bin.real/`
   **and** `bin.real/ruby_builtin_dlls/` (Ruby loads runtime DLLs from the
-  latter), so `OPENSSL_LIBRARY_VERSION` reads 3.5.9; and (3) fails unless both
+  latter), so `OPENSSL_LIBRARY_VERSION` reads 3.5.10; and (3) fails unless both
   match `OPENSSL_EXPECTED_VERSION`. The compiled-in `OPENSSLDIR` is
   `C:/Program Files/Cloudaware/Breeze/etc/ssl` (`build-openssl.sh -d`), a
   directory unprivileged users cannot create.

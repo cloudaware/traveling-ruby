@@ -60,7 +60,7 @@ jobs:
           path: macos/runtime/
           key: ${{ steps.cache-key.outputs.key }}
       
-      - name: Build runtime (OpenSSL 3.5.9, zlib 1.4)
+      - name: Build runtime (OpenSSL 3.5.10, zlib 1.4)
         if: steps.cache-runtime.outputs.cache-hit != 'true'
         run: |
           echo "Building new runtime..."
@@ -121,7 +121,7 @@ jobs:
       #     key: ${{ needs.package-runtime.outputs.cache-key }}
       #     fail-on-cache-miss: true
       
-      - name: download freshly-built runtime (OpenSSL 3.5.9)
+      - name: download freshly-built runtime (OpenSSL 3.5.10)
         uses: actions/download-artifact@v5
         with:
           name: macos-runtime-arm64-gha.tar.gz

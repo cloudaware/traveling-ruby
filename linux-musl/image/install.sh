@@ -3,7 +3,7 @@ set -e
 # shellcheck source=linux/image/functions.sh
 source /tr_build/functions.sh
 
-OPENSSL_VERSION=3.5.9
+OPENSSL_VERSION=3.5.10
 MYSQL_LIB_VERSION=6.1.9
 POSTGRESQL_VERSION=15.14
 ICU_RELEASE_VERSION=78.1
